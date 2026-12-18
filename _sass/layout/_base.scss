@@ -11,11 +11,17 @@ html {
 }
 
 /* Full-viewport background photo on a fixed pseudo-element, which is more
-   reliable than `background-attachment: fixed` (ignored by many mobile browsers). */
+   reliable than `background-attachment: fixed` (ignored by many mobile browsers).
+   Height uses the *large* viewport (URL bar hidden) so the layer keeps a constant
+   size and the photo doesn't rescale/jump when the mobile URL bar shows or hides. */
 body::before {
   content: "";
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;  /* fallback: mobile browsers resolve vh to the large viewport */
+  height: 100lvh;
   z-index: -1;
   background: url("/images/background.jpg") center 25% / cover no-repeat;
   pointer-events: none;
