@@ -28,10 +28,10 @@ redirect_from:
 
 * **Institute for Artificial Intelligence Research and Development of Serbia** (2024 - 2026)
   * Junior Research Assistant -- AI in Healthcare & Life Sciences
-  * Developing end-to-end and lab-in-the-loop AI/ML solutions for computational biology, drug development, and protein engineering.
-  * Tuning LLMs for protein embeddings, sequence generation, and functional property prediction.
-  * Building drug--target interaction, molecular docking, and affinity prediction models using protein sequence and molecular graph representations.
-  * Designing molecular optimization and generative modeling pipelines under structural and property constraints.
+  * Developed end-to-end and lab-in-the-loop AI/ML solutions for computational biology, drug development, and protein engineering.
+  * Tuned LLMs for protein embeddings, sequence generation, and functional property prediction.
+  * Built drug--target interaction, molecular docking, and affinity prediction models using protein sequence and molecular graph representations.
+  * Designed molecular optimization and generative modeling pipelines under structural and property constraints.
   * Work resulted in a paper published at an international conference, two EU-funded research grant applications, and multiple successful collaborations with academic and industrial partners.
 
 * **United Nations Development Programme** (2024 - 2025)

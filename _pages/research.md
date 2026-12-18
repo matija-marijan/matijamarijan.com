@@ -23,7 +23,7 @@ Here are some of the research topics I am working on:
 
 My research in computational biology explores how machine learning can accelerate various tasks and solve complex problems in this field. I focus on developing AI/ML models, iterative pipelines and optimization frameworks for drug development, molecular design, and protein engineering. 
 
-Current research projects include:
+Research projects include:
 
 * Evaluation of drug--target affinity prediction models using molecular graphs and protein language models ([GitHub](https://github.com/matija-marijan/PLM-GraphDTA))
 * Multi-objective latent space optimization of molecular and peptide properties under structural constraints
