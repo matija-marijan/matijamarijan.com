@@ -81,7 +81,7 @@ body {
   margin: 0;
   display: flex;
   flex-direction: column;
-  min-height: calc(100vh + 0.1%); /* Always slightly taller than viewport */
+  min-height: 100vh; /* fill the viewport exactly (border-box includes masthead padding) */
   padding: $masthead-height 0 0;
   font-family: $global-font-family;
   line-height: 1.5;
