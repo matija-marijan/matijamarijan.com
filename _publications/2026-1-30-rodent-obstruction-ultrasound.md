@@ -3,7 +3,6 @@ title: "Drone-Enabled Non-Invasive Ultrasound Method for Rodent Deterrence"
 collection: publications
 category: manuscripts
 permalink: /publication/2026-1-30-rodent-obstruction-ultrasound
-# excerpt: 'This paper is about fixing template issue #693.'
 show_excerpt: false
 date: 2026-01-30
 venue: 'Drones'
