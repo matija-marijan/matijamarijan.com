@@ -13,14 +13,19 @@ var $hlinks = $('#site-nav .hidden-links');
 
 var breaks = [];
 
+// On mobile, put every non-persistent link in the hamburger menu
+var mobileQuery = window.matchMedia("(max-width: 768px)");
+
 function updateNav() {
 
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
-  // The visible list is overflowing the nav
-  if ($vlinks.width() > availableSpace) {
+  var collapseAll = mobileQuery.matches;
 
-    while ($vlinks.width() > availableSpace && $vlinks.children("*:not(.persist)").length > 0) {
+  // The visible list is overflowing the nav (or we are on mobile)
+  if (collapseAll || $vlinks.width() > availableSpace) {
+
+    while ((collapseAll || $vlinks.width() > availableSpace) && $vlinks.children("*:not(.persist)").length > 0) {
       // Record the width of the list
       breaks.push($vlinks.width());
 
