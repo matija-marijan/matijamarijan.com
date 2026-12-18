@@ -54,6 +54,7 @@ $medium                     : 768px !default;   // was 768px
 $medium-wide                : 900px !default;   // was 900px
 $large                      : 925px !default;   // was 925px
 $x-large                    : 1280px !default;  // was 1280px
+$content-max-width          : 56rem !default;   // cap for the main panel, masthead and footer (~1008px at 18px)
 
 /* ==========================================================================
    Grid
