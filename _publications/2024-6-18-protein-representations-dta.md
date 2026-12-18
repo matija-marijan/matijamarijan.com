@@ -8,7 +8,7 @@ show_excerpt: false
 date: 2024-06-18
 venue: '5th Belgrade Bioinformatics Conference'
 paperurl: 'https://belbi.bg.ac.rs/wp-content/uploads/2024/07/BelBi2024-Book-of-Abstracts.pdf'
-citation: '<b>M. Marijan</b>, I. Tanasijević, &quot;Impact of Protein Representations on Drug–Target Affinity Prediction&quot; <i>5th Belgrade Bioinformatics Conference</i>.'
+citation: '<b>M. Marijan</b>, I. Tanasijević, &quot;Impact of Protein Representations on Drug–Target Affinity Prediction,&quot; <i>5th Belgrade Bioinformatics Conference</i>, 2024.'
 ---
 
 Accurate and rapid prediction of the binding affinity between potential drug candidates and target proteins can significantly hasten the drug discovery and development process. Utilizing artificial intelligence (AI) models to predict drug-target affinity (DTA) is an affordable and efficient strategy for sifting out undesirable molecules and identifying promising drug candidates. This approach allows researchers to focus on the most promising compounds for further in silico and wet lab experiments, thereby streamlining the overall workflow.
