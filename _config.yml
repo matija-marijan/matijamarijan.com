@@ -165,6 +165,14 @@ include:
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - talkmap.py
   - .asset-cache
   - .bundle
   - .github
